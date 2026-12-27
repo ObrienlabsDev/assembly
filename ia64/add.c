@@ -1,4 +1,8 @@
 #include <stdio.h>
 int main(void) {
-	printf("hw\n");
+	register int a = 16;
+	register int b = 32;
+	a += b;
+	printf("%d\n", a);
+	return a;
 }
